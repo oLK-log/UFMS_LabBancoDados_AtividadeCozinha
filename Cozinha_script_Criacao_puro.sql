@@ -157,7 +157,7 @@ CREATE TABLE IF NOT EXISTS `Pedido_despachado_entregador`(
 -- Criando Tabela Entregador_entrega_pedido
 CREATE TABLE IF NOT EXISTS `Entregador_entrega_pedido`(
     `entregador` int NOT NULL,
-    `pedido` int NOT NULL,
+    `pedido` int NOT NULL UNIQUE,
     `data`date NOT NULL,
     `hora` time NOT NULL,
     PRIMARY KEY(`entregador`,`pedido`),

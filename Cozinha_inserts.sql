@@ -58,7 +58,9 @@ INSERT INTO `Pedido` (`idPedido`,`idCliente`) VALUES
     (2,1),
     (3,2),
     (4,3),
-    (5,4);
+    (5,4),
+    (6,3),
+    (7,4);
 -- inserindo dados na tabela Prato
 INSERT INTO `Prato` (`idPrato`,`nome`,`preco`) VALUES
 	(1, 'Bife Acebolado', 56.10),
@@ -85,7 +87,9 @@ INSERT INTO `Prato_pertence_pedido`(`idPrato`,`idPedido`,`quantidade`) VALUES
     (5, 2, 2),
     (5, 3, 3),
     (5, 4, 4),
-    (5, 5, 5);
+    (5, 5, 5),
+    (3, 6, 2),
+    (5, 7, 3);
 -- inserindo na tabela Guarnicao
 INSERT INTO `Guarnicao`(`idGuarnicao`,`nomeGuarnicao`,`descricaoGuarnicao`) VALUES
 	(1, 'arroz', 'Arroz de pomodolro fresco 300g'),
@@ -147,7 +151,9 @@ INSERT INTO `Pedido_despachado_entregador`(`pedido`, `entregador`,`hora`) VALUES
     (2,4,'12:20'),
     (3,5,'23:20'),
     (4,8,'14:20'),
-    (5,10,'16:20');
+    (5,10,'16:20'),
+    (6,2, '15:10'),
+    (7,1, '15:10');
 
 -- inserts entrgador_entrega-pedido
 INSERT INTO `Entregador_entrega_pedido`(`entregador`,`pedido`,`data`,`hora`) VALUES
@@ -155,4 +161,18 @@ INSERT INTO `Entregador_entrega_pedido`(`entregador`,`pedido`,`data`,`hora`) VAL
     (4,2,'2025-08-27','12:50'),
     (5,3,'2025-08-27','23:30'),
     (8,4,'2025-08-26','14:50'),
-    (10,5,'2025-08-26','16:40');
+    (10,5,'2025-08-26','16:40'),
+    (2,6,'2025-09-28','15:30'),
+    (1,7,'2025-09-28','15:30');
+
+/*
+-- inserindo mais um pedido
+INSERT INTO `Pedido`(`idPedido`,`idCliente`) VALUES
+	(7,4);
+INSERT INTO `Prato_pertence_pedido`(`idPrato`,`idPedido`,`quantidade`) VALUES
+	(5, 7, 3);
+INSERT INTO `Pedido_despachado_entregador`(`pedido`, `entregador`,`hora`) VALUES
+	(7,1, '15:10');
+INSERT INTO `Entregador_entrega_pedido`(`entregador`,`pedido`,`data`,`hora`) VALUES
+	(1,6,'2025-09-28','15:30');
+*/
